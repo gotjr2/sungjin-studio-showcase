@@ -1,7 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://gotjr2.github.io/sungjin-studio-showcase/</loc></url>
-<url><loc>https://gotjr2.github.io/sungjin-studio-showcase/en.html</loc></url>
-<url><loc>https://gotjr2.github.io/sungjin-studio-showcase/guide.html</loc></url>
-<url><loc>https://gotjr2.github.io/sungjin-studio-showcase/check.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/check.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/check.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/check-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/check.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/check-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/check.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/check-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/check.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/guide.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
 </urlset>
