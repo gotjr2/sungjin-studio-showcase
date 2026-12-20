@@ -9,6 +9,10 @@
 
 ## 한국어
 
+- [방송 자막 편집 전후 비교](https://gotjr2.github.io/sungjin-studio-showcase/lab.html)
+- [영상 편집자 무료 자료실](https://gotjr2.github.io/sungjin-studio-showcase/kit.html)
+- [제작사와 편집팀을 위한 방송 편집 자동화 협업](https://gotjr2.github.io/sungjin-studio-showcase/pilot.html)
+
 - [방송 자막 디자인·배치 시뮬레이터](https://gotjr2.github.io/sungjin-studio-showcase/layout.html)
 - [영상 편집 자동화 시간 절감 계산기](https://gotjr2.github.io/sungjin-studio-showcase/savings.html)
 - [프리미어 프로 내보내기 후 자막이 안 보일 때](https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html)
@@ -37,6 +41,10 @@
 시험 수치는 실제 방송 채택률이나 작업 시간 절감률을 나타내지 않습니다. 공개용 자료에는 시연 코드와 집계 결과만 포함했습니다.
 
 ## English
+
+- [Compare caption edits](https://gotjr2.github.io/sungjin-studio-showcase/lab-en.html)
+- [Free editor downloads](https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html)
+- [Broadcast editing automation for production teams](https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html)
 
 - [Caption layout simulator](https://gotjr2.github.io/sungjin-studio-showcase/layout-en.html)
 - [Editing time savings calculator](https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html)

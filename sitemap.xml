@@ -158,4 +158,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html"/>
   </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/lab.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/lab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/lab-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/lab.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/lab-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/lab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/lab-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/lab.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/kit.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/kit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/kit.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/kit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/kit.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/pilot.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/pilot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/pilot.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/pilot.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/pilot.html"/>
+  </url>
 </urlset>

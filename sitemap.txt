@@ -21,3 +21,9 @@ https://gotjr2.github.io/sungjin-studio-showcase/savings.html
 https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html
 https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html
 https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/lab.html
+https://gotjr2.github.io/sungjin-studio-showcase/lab-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/kit.html
+https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/pilot.html
+https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html
