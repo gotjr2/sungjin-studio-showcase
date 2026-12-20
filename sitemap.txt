@@ -1,4 +1,5 @@
 https://gotjr2.github.io/sungjin-studio-showcase/
 https://gotjr2.github.io/sungjin-studio-showcase/en.html
-https://gotjr2.github.io/sungjin-studio-showcase/guide.html
 https://gotjr2.github.io/sungjin-studio-showcase/check.html
+https://gotjr2.github.io/sungjin-studio-showcase/check-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/guide.html
