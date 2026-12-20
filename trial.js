@@ -81,13 +81,13 @@ id('zone').onclick=()=>{box=[510,655,1410,1030];edit()};id('clear').onclick=()=>
 function point(e){const r=screen.getBoundingClientRect();return [Math.max(0,Math.min(1920,(e.clientX-r.left)*1920/r.width)),Math.max(0,Math.min(1080,(e.clientY-r.top)*1080/r.height))]}
 screen.onpointerdown=e=>{screen.setPointerCapture(e.pointerId);drag=point(e)};
 screen.onpointercancel=()=>{drag=null};
-screen.onpointermove=e=>{if(!drag)return;const [x,y]=point(e),[a,b]=drag;if(Math.abs(x-a)>14&&Math.abs(y-b)>14){box=[Math.min(a,x),Math.min(b,y),Math.max(a,x),Math.max(b,y)];edit()}};
+screen.onpointermove=e=>{if(!drag)return;const [x,y]=point(e),[a,b]=drag;if(Math.abs(x-a)>14&&Math.abs(y-b)>14){box=[Math.min(a,x),Math.min(b,y),Math.max(a,x),Math.max(b,y)];edit();screen.dispatchEvent(new Event('zone-set'))}};
 screen.onpointerup=e=>{screen.onpointermove(e);drag=null};
 id('save').onclick=()=>{
  const png=document.createElement('canvas');png.width=1920;png.height=1080;
  if(original||!label(png.getContext('2d'),id('phrase').value,style,box,true))return;
  png.toBlob(blob=>{if(!blob){id('status').textContent=t('PNG 생성 실패','PNG generation failed');return}
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Sungjin-Caption.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Sungjin-Caption.png';a.click();id('save').dispatchEvent(new Event('png-request'));setTimeout(()=>URL.revokeObjectURL(a.href),30000)});
 };
 reset();
 })();
