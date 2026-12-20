@@ -9,6 +9,10 @@
 
 ## 한국어
 
+- [방송 자막 디자인·배치 시뮬레이터](https://gotjr2.github.io/sungjin-studio-showcase/layout.html)
+- [영상 편집 자동화 시간 절감 계산기](https://gotjr2.github.io/sungjin-studio-showcase/savings.html)
+- [프리미어 프로 내보내기 후 자막이 안 보일 때](https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html)
+
 - [자막 노출 시간 계산기](https://gotjr2.github.io/sungjin-studio-showcase/duration.html)
 - [29.97fps 프레임·타임코드 변환기](https://gotjr2.github.io/sungjin-studio-showcase/timecode.html)
 - [SRT 자막 오류 자동 교정기](https://gotjr2.github.io/sungjin-studio-showcase/repair.html)
@@ -33,6 +37,10 @@
 시험 수치는 실제 방송 채택률이나 작업 시간 절감률을 나타내지 않습니다. 공개용 자료에는 시연 코드와 집계 결과만 포함했습니다.
 
 ## English
+
+- [Caption layout simulator](https://gotjr2.github.io/sungjin-studio-showcase/layout-en.html)
+- [Editing time savings calculator](https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html)
+- [Missing captions after export in Premiere Pro](https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html)
 
 - [Caption duration calculator](https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html)
 - [29.97 fps frame and timecode converter](https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html)

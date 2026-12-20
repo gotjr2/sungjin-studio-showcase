@@ -116,4 +116,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study.html"/>
   </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/layout.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/layout.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/layout-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/layout.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/layout-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/layout.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/layout-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/layout.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/savings.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/savings.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/savings.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/savings.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/savings.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html"/>
+  </url>
 </urlset>
