@@ -27,3 +27,5 @@ https://gotjr2.github.io/sungjin-studio-showcase/kit.html
 https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html
 https://gotjr2.github.io/sungjin-studio-showcase/pilot.html
 https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/trial.html
+https://gotjr2.github.io/sungjin-studio-showcase/trial-en.html
