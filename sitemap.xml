@@ -32,4 +32,88 @@
     <loc>https://gotjr2.github.io/sungjin-studio-showcase/guide.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/duration.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/duration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/duration.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/duration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/duration.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/timecode.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/timecode.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/timecode.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/timecode.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/timecode.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/repair.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/repair.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/repair-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/repair.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/repair-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/repair.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/repair-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/repair.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/workflow.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/workflow.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/workflow-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/workflow.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/workflow-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/workflow.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/workflow-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/workflow.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/hold.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/hold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/hold-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/hold.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/hold-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/hold.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/hold-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/hold.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/case-study.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study.html"/>
+  </url>
+  <url>
+    <loc>https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gotjr2.github.io/sungjin-studio-showcase/case-study.html"/>
+  </url>
 </urlset>

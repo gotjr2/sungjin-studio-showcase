@@ -3,3 +3,15 @@ https://gotjr2.github.io/sungjin-studio-showcase/en.html
 https://gotjr2.github.io/sungjin-studio-showcase/check.html
 https://gotjr2.github.io/sungjin-studio-showcase/check-en.html
 https://gotjr2.github.io/sungjin-studio-showcase/guide.html
+https://gotjr2.github.io/sungjin-studio-showcase/duration.html
+https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/timecode.html
+https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/repair.html
+https://gotjr2.github.io/sungjin-studio-showcase/repair-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/workflow.html
+https://gotjr2.github.io/sungjin-studio-showcase/workflow-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/hold.html
+https://gotjr2.github.io/sungjin-studio-showcase/hold-en.html
+https://gotjr2.github.io/sungjin-studio-showcase/case-study.html
+https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html

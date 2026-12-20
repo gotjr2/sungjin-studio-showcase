@@ -9,6 +9,13 @@
 
 ## 한국어
 
+- [자막 노출 시간 계산기](https://gotjr2.github.io/sungjin-studio-showcase/duration.html)
+- [29.97fps 프레임·타임코드 변환기](https://gotjr2.github.io/sungjin-studio-showcase/timecode.html)
+- [SRT 자막 오류 자동 교정기](https://gotjr2.github.io/sungjin-studio-showcase/repair.html)
+- [프리미어 프로 자막 자동화 실무 가이드](https://gotjr2.github.io/sungjin-studio-showcase/workflow.html)
+- [프리미어 프로 이미지 시퀀스 마지막 프레임 고정](https://gotjr2.github.io/sungjin-studio-showcase/hold.html)
+- [방송 자막 자동화 사례 연구 · 352장과 6프레임](https://gotjr2.github.io/sungjin-studio-showcase/case-study.html)
+
 방송 편집자 김성진입니다. 자막을 고칠 때 다른 시퀀스에 쓰인 같은 이미지까지 바뀌면 어떻게 될까요? Sungjin Studio AI는 자막의 문안과 화면 배치를 검토하고, 공유 소스를 보호하며 새 편집 사본을 만드는 Premiere용 도구입니다.
 
 ### 사례 연구
@@ -26,6 +33,13 @@
 시험 수치는 실제 방송 채택률이나 작업 시간 절감률을 나타내지 않습니다. 공개용 자료에는 시연 코드와 집계 결과만 포함했습니다.
 
 ## English
+
+- [Caption duration calculator](https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html)
+- [29.97 fps frame and timecode converter](https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html)
+- [SRT subtitle repair tool](https://gotjr2.github.io/sungjin-studio-showcase/repair-en.html)
+- [Premiere Pro caption automation workflow](https://gotjr2.github.io/sungjin-studio-showcase/workflow-en.html)
+- [Hold the last frame of an image sequence in Premiere Pro](https://gotjr2.github.io/sungjin-studio-showcase/hold-en.html)
+- [Broadcast caption automation case study](https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html)
 
 I'm Sungjin Kim, a broadcast editor building Premiere tools. Replacing a caption can change every sequence that shares its source. My workflow identifies those dependencies, keeps the original project intact and lets editors compare a revised copy.
 
