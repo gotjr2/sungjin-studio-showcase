@@ -1,0 +1,36 @@
+# Sungjin Studio AI
+**김성진 · Sungjin Kim**　/　Broadcast editing & Premiere automation
+
+[한국어](#한국어) · [English](#english) · [시연 열기](https://gotjr2.github.io/sungjin-studio-showcase/) · [Interactive demo](https://gotjr2.github.io/sungjin-studio-showcase/?lang=en) · [GitHub](https://github.com/gotjr2)
+
+## 한국어
+
+방송 편집자 김성진입니다. 자막을 고칠 때 다른 시퀀스에 쓰인 같은 이미지까지 바뀌면 어떻게 될까요? Sungjin Studio AI는 자막의 문안과 화면 배치를 검토하고, 공유 소스를 보호하며 새 편집 사본을 만드는 Premiere용 도구입니다.
+
+### 사례 연구
+
+| 시험 | 확인한 결과 |
+|---|---|
+| 자막 일괄 제작 | HD 투명 PNG 352장 출력. 모두 비어 있지 않았고 알파 32 이상인 픽셀이 바깥 5% 여백을 침범하지 않았습니다. |
+| 호환성 | 합성 프로젝트로 해상도 3종과 프레임 속도 8종을 조합한 패널 자체 검사 24건 통과 |
+| 미디어 교체 | 9건 중 공유 항목 3건을 제외하고 시험 사본에 6건 연결. 모든 클립의 시작·종료 프레임 유지 |
+
+### 직접 비교하기
+
+저장소를 내려받고 `index.html`을 브라우저에서 열면 됩니다. 60프레임에서 기존과 조정 후를 전환한 뒤 슬라이더를 움직여 보세요. 가상의 장면에서 6프레임 차이와 강조 문구를 비교할 수 있습니다.
+
+시험 수치는 실제 방송 채택률이나 작업 시간 절감률을 나타내지 않습니다. 공개용 자료에는 시연 코드와 집계 결과만 포함했습니다.
+
+## English
+
+I'm Sungjin Kim, a broadcast editor building Premiere tools. Replacing a caption can change every sequence that shares its source. My workflow identifies those dependencies, keeps the original project intact and lets editors compare a revised copy.
+
+| Test | Result |
+|---|---|
+| Batch graphics | All 352 HD transparent PNG drafts contained visible pixels. Pixels with alpha ≥ 32 stayed inside the 5% inset. |
+| Compatibility | 24 panel self-tests passed using synthetic projects at three resolutions and eight frame rates. |
+| Media replacement | Six stills were relinked in a test copy. Three shared sources were protected. Clip boundaries stayed unchanged. |
+
+Download this repository and open `index.html` in a browser. Select **English** and compare both versions at frame 60. The fictional scene demonstrates a six-frame hold and an emphasis change.
+
+These are engineering checks. Broadcast adoption and editing time savings have not been measured. Only the demonstration and aggregate results are included here.
