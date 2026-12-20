@@ -4,7 +4,8 @@ const $=n=>document.getElementById(n),en=document.documentElement.lang==='en',t=
 const tag='G-VR2SXSP61B',key='sj.trial.06.consent1',days=30*86400000;
 const path='/sungjin-studio-showcase/',url='https://gotjr2.github.io'+path+(en?'trial-en.html':'trial.html');
 const qa=location.hash==='#sj-check';
-const valid=location.origin+location.pathname===url&&!location.search&&(!location.hash||qa);
+const viaDemo=location.hash==='#demo-trial';
+const valid=location.origin+location.pathname===url&&!location.search&&(!location.hash||qa||viaDemo);
 const blocked=!valid||navigator.globalPrivacyControl===true||navigator.doNotTrack==='1';
 const seen=new Set();
 const events=['trial_visit','trial_start','trial_text','trial_style','trial_zone','trial_timing','trial_png','trial_contact','trial_contact_after_png'];
@@ -36,6 +37,7 @@ function boot(){
  if(qa){gtag('event','sj_setup_check',{send_to:tag,debug_mode:true});return}
  gtag('event','page_view',{send_to:tag,page_location:url,page_referrer:''});
  hit('trial_visit');
+ if(viaDemo)gtag('event','trial_from_demo',{send_to:tag,trial_language:en?'en':'ko',page_location:url,page_referrer:''});
 }
 function hit(n){
  if(!enabled||!booted||qa||Date.now()>=until||seen.has(n)||!events.includes(n))return;

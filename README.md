@@ -1,7 +1,13 @@
 # Sungjin Studio AI
 **김성진 · Sungjin Kim**　/　Broadcast editing & Premiere automation
 
-[자막 디자인 무료 체험](https://gotjr2.github.io/sungjin-studio-showcase/trial.html) · [Try Caption Pro in your browser](https://gotjr2.github.io/sungjin-studio-showcase/trial-en.html)
+### Caption Pro · 30초 시연 / 30-second demo
+
+[![하단을 비워 두고 자막을 위로 옮기는 시연 · Watch the caption move above the protected area](https://gotjr2.github.io/sungjin-studio-showcase/caption-cover.png)](https://gotjr2.github.io/sungjin-studio-showcase/#demo)
+
+[▶ 한국어 시연](https://gotjr2.github.io/sungjin-studio-showcase/#demo) · [Watch with English captions](https://gotjr2.github.io/sungjin-studio-showcase/en.html#demo) · [MP4](https://gotjr2.github.io/sungjin-studio-showcase/caption-demo.mp4)
+
+[내 자막 무료로 만들기](https://gotjr2.github.io/sungjin-studio-showcase/trial.html#demo-trial) · [Try Caption Pro free](https://gotjr2.github.io/sungjin-studio-showcase/trial-en.html#demo-trial)
 
 [한국어](#한국어) · [English](#english) · [시연 열기](https://gotjr2.github.io/sungjin-studio-showcase/) · [Interactive demo](https://gotjr2.github.io/sungjin-studio-showcase/en.html) · [GitHub](https://github.com/gotjr2)
 
