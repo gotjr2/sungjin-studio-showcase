@@ -11,7 +11,7 @@
 
 [한국어](#한국어) · [English](#english) · [시연 열기](https://gotjr2.github.io/sungjin-studio-showcase/) · [Interactive demo](https://gotjr2.github.io/sungjin-studio-showcase/en.html) · [GitHub](https://github.com/gotjr2)
 
-[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Premiere CCX & English guide](https://gotjr2.github.io/sungjin-studio-showcase/guide.html#en) · [패널 소스](panel/) · [공개 문의 / Public inquiry](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
+[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Premiere CCX & English guide](https://gotjr2.github.io/sungjin-studio-showcase/guide.html#en) · [Caption Check v1.1.0](https://github.com/gotjr2/premiere-caption-check/releases/tag/v1.1.0) · [패널 소스](https://github.com/gotjr2/premiere-caption-check/tree/v1.1.0/panel) · [공개 문의 / Public inquiry](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
 
 문의에 연락처나 방송 원본을 포함하지 마세요. Please keep personal details and client media out of public issues.
 
