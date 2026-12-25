@@ -1,3 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sungjin Studio">
-<rect width="64" height="64" rx="15" fill="#214edb"/><path fill="#fff" d="M14 13h39l-6 10H24l-3 5h17l-6 9H8l3-15z"/><path fill="#95f6d8" d="M50 51H11l6-10h23l3-5H26l6-9h24l-3 15z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="EditNerdMan">
+<rect width="400" height="400" fill="#D5FF4B"/>
+<g fill="#101125"><rect x="54" y="134" width="292" height="25" rx="10"/><rect x="51" y="122" width="138" height="120" rx="29"/><rect x="210" y="122" width="138" height="120" rx="29"/></g>
+<g fill="#FFF9E9"><rect x="73" y="145" width="94" height="74" rx="10"/><rect x="232" y="145" width="94" height="74" rx="10"/></g>
+<g fill="#101125"><rect x="103" y="162" width="15" height="39" rx="3"/><rect x="126" y="162" width="15" height="39" rx="3"/><path d="M265 159l38 22-38 24z"/></g>
+<path d="M159 278Q212 299 244 267" fill="none" stroke="#101125" stroke-width="16" stroke-linecap="round"/>
 </svg>

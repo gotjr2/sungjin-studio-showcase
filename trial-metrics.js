@@ -2,7 +2,7 @@
 (()=>{
 const $=n=>document.getElementById(n),en=document.documentElement.lang==='en',t=(a,b)=>en?b:a;
 const tag='G-VR2SXSP61B',key='sj.trial.06.consent1',days=30*86400000;
-const path='/sungjin-studio-showcase/',url='https://gotjr2.github.io'+path+(en?'trial-en.html':'trial.html');
+const path='/caption-tools/',url='https://editnerdman.github.io'+path+(en?'trial-en.html':'trial.html');
 const qa=location.hash==='#sj-check';
 const youtube=location.hash==='#youtube';
 const viaDemo=location.hash==='#demo-trial';

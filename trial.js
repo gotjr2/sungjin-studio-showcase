@@ -87,7 +87,7 @@ id('save').onclick=()=>{
  const png=document.createElement('canvas');png.width=1920;png.height=1080;
  if(original||!label(png.getContext('2d'),id('phrase').value,style,box,true))return;
  png.toBlob(blob=>{if(!blob){id('status').textContent=t('PNG 생성 실패','PNG generation failed');return}
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Sungjin-Caption.png';a.click();id('save').dispatchEvent(new Event('png-request'));setTimeout(()=>URL.revokeObjectURL(a.href),30000)});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='EditNerdMan-Caption.png';a.click();id('save').dispatchEvent(new Event('png-request'));setTimeout(()=>URL.revokeObjectURL(a.href),30000)});
 };
 reset();
 })();

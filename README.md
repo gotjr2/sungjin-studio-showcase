@@ -1,38 +1,38 @@
-# Sungjin Studio AI
-**김성진 · Sungjin Kim**　/　Broadcast editing & Premiere automation
+# EditNerdMan Caption Tools
+**Broadcast editing & Premiere automation**
 
 ### Caption Pro · 30초 시연 / 30-second demo
 
-[![하단을 비워 두고 자막을 위로 옮기는 시연 · Watch the caption move above the protected area](https://gotjr2.github.io/sungjin-studio-showcase/caption-cover.png)](https://gotjr2.github.io/sungjin-studio-showcase/#demo)
+[![하단을 비워 두고 자막을 위로 옮기는 시연 · Watch the caption move above the protected area](https://editnerdman.github.io/caption-tools/caption-cover.png)](https://editnerdman.github.io/caption-tools/#demo)
 
-[▶ 한국어 시연](https://gotjr2.github.io/sungjin-studio-showcase/#demo) · [Watch with English captions](https://gotjr2.github.io/sungjin-studio-showcase/en.html#demo) · [MP4](https://gotjr2.github.io/sungjin-studio-showcase/caption-demo.mp4)
+[▶ 한국어 시연](https://editnerdman.github.io/caption-tools/#demo) · [Watch with English captions](https://editnerdman.github.io/caption-tools/en.html#demo) · [MP4](https://editnerdman.github.io/caption-tools/caption-demo.mp4)
 
-[내 자막 무료로 만들기](https://gotjr2.github.io/sungjin-studio-showcase/trial.html#demo-trial) · [Try Caption Pro free](https://gotjr2.github.io/sungjin-studio-showcase/trial-en.html#demo-trial)
+[내 자막 무료로 만들기](https://editnerdman.github.io/caption-tools/trial.html#demo-trial) · [Try Caption Pro free](https://editnerdman.github.io/caption-tools/trial-en.html#demo-trial)
 
-[한국어](#한국어) · [English](#english) · [시연 열기](https://gotjr2.github.io/sungjin-studio-showcase/) · [Interactive demo](https://gotjr2.github.io/sungjin-studio-showcase/en.html) · [GitHub](https://github.com/gotjr2)
+[한국어](#한국어) · [English](#english) · [시연 열기](https://editnerdman.github.io/caption-tools/) · [Interactive demo](https://editnerdman.github.io/caption-tools/en.html) · [GitHub](https://github.com/EditNerdMan)
 
-[무료 SRT 검사기](https://gotjr2.github.io/sungjin-studio-showcase/check.html) · [Premiere CCX & English guide](https://gotjr2.github.io/sungjin-studio-showcase/guide.html#en) · [Caption Check v1.1.0](https://github.com/gotjr2/premiere-caption-check/releases/tag/v1.1.0) · [패널 소스](https://github.com/gotjr2/premiere-caption-check/tree/v1.1.0/panel) · [공개 문의 / Public inquiry](https://github.com/gotjr2/sungjin-studio-showcase/issues/new?template=collaboration.md)
+[무료 SRT 검사기](https://editnerdman.github.io/caption-tools/check.html) · [Premiere CCX & English guide](https://editnerdman.github.io/caption-tools/guide.html#en) · [Caption Check 내려받기](https://github.com/EditNerdMan/premiere-caption-check/releases/latest) · [패널 소스](https://github.com/EditNerdMan/premiere-caption-check/tree/main/panel) · [공개 문의 / Public inquiry](https://github.com/EditNerdMan/caption-tools/issues/new?template=collaboration.md)
 
 문의에 연락처나 방송 원본을 포함하지 마세요. Please keep personal details and client media out of public issues.
 
 ## 한국어
 
-- [방송 자막 편집 전후 비교](https://gotjr2.github.io/sungjin-studio-showcase/lab.html)
-- [영상 편집자 무료 자료실](https://gotjr2.github.io/sungjin-studio-showcase/kit.html)
-- [제작사와 편집팀을 위한 방송 편집 자동화 협업](https://gotjr2.github.io/sungjin-studio-showcase/pilot.html)
+- [방송 자막 편집 전후 비교](https://editnerdman.github.io/caption-tools/lab.html)
+- [영상 편집자 무료 자료실](https://editnerdman.github.io/caption-tools/kit.html)
+- [제작사와 편집팀을 위한 방송 편집 자동화 협업](https://editnerdman.github.io/caption-tools/pilot.html)
 
-- [방송 자막 디자인·배치 시뮬레이터](https://gotjr2.github.io/sungjin-studio-showcase/layout.html)
-- [영상 편집 자동화 시간 절감 계산기](https://gotjr2.github.io/sungjin-studio-showcase/savings.html)
-- [프리미어 프로 내보내기 후 자막이 안 보일 때](https://gotjr2.github.io/sungjin-studio-showcase/export-captions.html)
+- [방송 자막 디자인·배치 시뮬레이터](https://editnerdman.github.io/caption-tools/layout.html)
+- [영상 편집 자동화 시간 절감 계산기](https://editnerdman.github.io/caption-tools/savings.html)
+- [프리미어 프로 내보내기 후 자막이 안 보일 때](https://editnerdman.github.io/caption-tools/export-captions.html)
 
-- [자막 노출 시간 계산기](https://gotjr2.github.io/sungjin-studio-showcase/duration.html)
-- [29.97fps 프레임·타임코드 변환기](https://gotjr2.github.io/sungjin-studio-showcase/timecode.html)
-- [SRT 자막 오류 자동 교정기](https://gotjr2.github.io/sungjin-studio-showcase/repair.html)
-- [프리미어 프로 자막 자동화 실무 가이드](https://gotjr2.github.io/sungjin-studio-showcase/workflow.html)
-- [프리미어 프로 이미지 시퀀스 마지막 프레임 고정](https://gotjr2.github.io/sungjin-studio-showcase/hold.html)
-- [방송 자막 자동화 사례 연구 · 352장과 6프레임](https://gotjr2.github.io/sungjin-studio-showcase/case-study.html)
+- [자막 노출 시간 계산기](https://editnerdman.github.io/caption-tools/duration.html)
+- [29.97fps 프레임·타임코드 변환기](https://editnerdman.github.io/caption-tools/timecode.html)
+- [SRT 자막 오류 자동 교정기](https://editnerdman.github.io/caption-tools/repair.html)
+- [프리미어 프로 자막 자동화 실무 가이드](https://editnerdman.github.io/caption-tools/workflow.html)
+- [프리미어 프로 이미지 시퀀스 마지막 프레임 고정](https://editnerdman.github.io/caption-tools/hold.html)
+- [방송 자막 자동화 사례 연구 · 352장과 6프레임](https://editnerdman.github.io/caption-tools/case-study.html)
 
-방송 편집자 김성진입니다. 자막을 고칠 때 다른 시퀀스에 쓰인 같은 이미지까지 바뀌면 어떻게 될까요? Sungjin Studio AI는 자막의 문안과 화면 배치를 검토하고, 공유 소스를 보호하며 새 편집 사본을 만드는 Premiere용 도구입니다.
+방송 편집자 EditNerdMan입니다. 자막을 고칠 때 다른 시퀀스에 쓰인 같은 이미지까지 바뀌면 어떻게 될까요? 제가 만든 Premiere용 도구는 자막의 문안과 화면 배치를 검토하고, 공유 소스를 보호하며 새 편집 사본을 만듭니다.
 
 ### 사례 연구
 
@@ -50,22 +50,22 @@
 
 ## English
 
-- [Compare caption edits](https://gotjr2.github.io/sungjin-studio-showcase/lab-en.html)
-- [Free editor downloads](https://gotjr2.github.io/sungjin-studio-showcase/kit-en.html)
-- [Broadcast editing automation for production teams](https://gotjr2.github.io/sungjin-studio-showcase/pilot-en.html)
+- [Compare caption edits](https://editnerdman.github.io/caption-tools/lab-en.html)
+- [Free editor downloads](https://editnerdman.github.io/caption-tools/kit-en.html)
+- [Broadcast editing automation for production teams](https://editnerdman.github.io/caption-tools/pilot-en.html)
 
-- [Caption layout simulator](https://gotjr2.github.io/sungjin-studio-showcase/layout-en.html)
-- [Editing time savings calculator](https://gotjr2.github.io/sungjin-studio-showcase/savings-en.html)
-- [Missing captions after export in Premiere Pro](https://gotjr2.github.io/sungjin-studio-showcase/export-captions-en.html)
+- [Caption layout simulator](https://editnerdman.github.io/caption-tools/layout-en.html)
+- [Editing time savings calculator](https://editnerdman.github.io/caption-tools/savings-en.html)
+- [Missing captions after export in Premiere Pro](https://editnerdman.github.io/caption-tools/export-captions-en.html)
 
-- [Caption duration calculator](https://gotjr2.github.io/sungjin-studio-showcase/duration-en.html)
-- [29.97 fps frame and timecode converter](https://gotjr2.github.io/sungjin-studio-showcase/timecode-en.html)
-- [SRT subtitle repair tool](https://gotjr2.github.io/sungjin-studio-showcase/repair-en.html)
-- [Premiere Pro caption automation workflow](https://gotjr2.github.io/sungjin-studio-showcase/workflow-en.html)
-- [Hold the last frame of an image sequence in Premiere Pro](https://gotjr2.github.io/sungjin-studio-showcase/hold-en.html)
-- [Broadcast caption automation case study](https://gotjr2.github.io/sungjin-studio-showcase/case-study-en.html)
+- [Caption duration calculator](https://editnerdman.github.io/caption-tools/duration-en.html)
+- [29.97 fps frame and timecode converter](https://editnerdman.github.io/caption-tools/timecode-en.html)
+- [SRT subtitle repair tool](https://editnerdman.github.io/caption-tools/repair-en.html)
+- [Premiere Pro caption automation workflow](https://editnerdman.github.io/caption-tools/workflow-en.html)
+- [Hold the last frame of an image sequence in Premiere Pro](https://editnerdman.github.io/caption-tools/hold-en.html)
+- [Broadcast caption automation case study](https://editnerdman.github.io/caption-tools/case-study-en.html)
 
-I'm Sungjin Kim, a broadcast editor building Premiere tools. Replacing a caption can change every sequence that shares its source. My workflow identifies those dependencies, keeps the original project intact and lets editors compare a revised copy.
+I'm EditNerdMan, a broadcast editor building Premiere tools. Replacing a caption can change every sequence that shares its source. My workflow identifies those dependencies, keeps the original project intact and lets editors compare a revised copy.
 
 | Test | Result |
 |---|---|
@@ -76,3 +76,5 @@ I'm Sungjin Kim, a broadcast editor building Premiere tools. Replacing a caption
 Download this repository and open `index.html` in a browser. Select **English** and compare both versions at frame 60. The fictional scene demonstrates a six-frame hold and an emphasis change.
 
 These are engineering checks. Broadcast adoption and editing time savings have not been measured. Only the demonstration and aggregate results are included here.
+
+[자막 사고를 잡는 과정은 유튜브 EditNerdMan에 있습니다. / Caption fixes on YouTube: EditNerdMan](https://www.youtube.com/@EditNerdMan)
